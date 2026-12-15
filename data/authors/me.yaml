@@ -2,99 +2,35 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Alex Johnson
-  given: Alex
-  family: Johnson
+  display: Shaikh Mohammad Ayan
+  given: Shaikh Mohammad
+  family: Ayan
 postnominals: []
 status:
-  icon: "💻"  # Emoji shown on avatar badge: 💻 developer, 🎨 designer, 🚀 startup, 🔬 researcher, 🎓 student
-role: Full-Stack Developer
-email: alex@example.com
+  icon: "🤖"
+role: AI/ML Intern · Ahmedabad, India
+email: ayan84956@gmail.com
 bio: |
-  Full-stack developer with 5+ years of experience building scalable web applications.
-  Passionate about modern JavaScript, cloud architecture, and creating delightful user experiences.
-
+  I build AI agents that work with real tools: GitLab agents that review and write code, a resume-screening agent for HR teams, RAG systems and AI assistants. Currently an AI/ML intern at SolGuruz.
 affiliations:
-  - name: Tech Corp
-    url: https://techcorp.example.com
-
+  - name: SolGuruz
 links:
   - icon: at-symbol
-    url: mailto:alex@example.com
+    url: mailto:ayan84956@gmail.com
     label: E-mail Me
   - icon: brands/github
-    url: https://github.com/alexjohnson
-  - icon: brands/linkedin
-    url: https://www.linkedin.com/in/alexjohnson/
-  - icon: brands/x
-    url: https://x.com/alexjohnson
-
-interests:
-  - Web Development
-  - Cloud Architecture
-  - Open Source
-  - Developer Experience
-
+    url: https://github.com/ayan84956-source
 education:
-  - degree: B.S. Computer Science
-    institution: State University
-    start: 2015-09-01
-    end: 2019-05-31
-    summary: |
-      Focus on software engineering and distributed systems.
-      Senior project on distributed caching systems.
-    button:
-      text: View Project
-      url: https://github.com/alexjohnson/senior-project
-      icon: brands/github
-
+  - degree: B.Tech, Information Technology
+    institution: RAI University, Saroda, Ahmedabad, Gujarat
+    start: 2025-01-01
+    end: 2028-12-31
+  - degree: Diploma, Information Technology
+    institution: LJ University, S-G Highway, Ahmedabad, Gujarat
+    end: 2024-12-31
 experience:
-  - role: Senior Software Engineer
-    org: Tech Corp
-    start: 2023-01-01
+  - role: AI/ML Intern
+    org: SolGuruz
+    start: 2026-09-01
     summary: |
-      Lead development of microservices architecture serving 1M+ users.
-      Improved API response time by 40% through optimization.
-      Mentored team of 5 junior developers.
-  - role: Full-Stack Developer
-    org: Startup Inc
-    start: 2021-06-01
-    end: 2022-12-31
-    summary: |
-      Built and deployed 3 production applications from scratch.
-      Implemented CI/CD pipeline reducing deployment time by 60%.
-      Led migration from monolith to microservices architecture.
-  - role: Junior Developer
-    org: Web Agency
-    start: 2020-01-01
-    end: 2021-05-31
-    summary: |
-      Developed client websites using React and modern web technologies.
-      Participated in code reviews and agile ceremonies.
-
-skills:
-  - name: Development
-    items:
-      - label: TypeScript
-        level: 5
-      - label: React
-        level: 5
-      - label: Node.js
-        level: 5
-      - label: Python
-        level: 4
-  - name: DevOps
-    items:
-      - label: Docker
-        level: 4
-      - label: AWS
-        level: 4
-      - label: CI/CD
-        level: 5
-
-languages:
-  - name: English
-    level: 5
-    label: Native
-
-awards: []
+      Built Groq LLM programs (text, database and voice) and explored vector databases (Chroma, Elasticsearch, pgvector), agentic AI, evaluation, CrewAI and MCP servers, then applied them to build several end-to-end systems (see Projects).
