@@ -141,30 +141,6 @@ sections:
         padding: ["4rem", "0", "4rem", "0"]
 
   - block: resume-experience
-    id: experience
-    content:
-      title: Experience
-      date_format: Jan 2006
-      items:
-        - title: AI/ML Intern
-          company: SolGuruz
-          company_url: ''
-          company_logo: ''
-          location: Ashram Road, Ahmedabad, Gujarat
-          date_start: '2026-09-01'
-          date_end: ''
-          description: |2-
-            Built Groq LLM programs (text, database and voice) and explored vector databases (Chroma, Elasticsearch, pgvector), agentic AI, evaluation, CrewAI and MCP servers, then applied them to build several end-to-end systems (see Projects).
-    design:
-      columns: '1'
-      background:
-        color:
-          light: "#ffffff"
-          dark: "#0d0d12"
-      spacing:
-        padding: ["4rem", "0", "4rem", "0"]
-
-  - block: resume-experience
     id: education
     content:
       title: Education
