@@ -10,7 +10,7 @@ sections:
     content:
       username: me
       greeting: "Hi, I'm"
-      show_status: true
+      show_status: false
       show_scroll_indicator: true
       typewriter:
         enable: true
