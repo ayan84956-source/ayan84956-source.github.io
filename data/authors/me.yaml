@@ -20,6 +20,12 @@ links:
     label: E-mail Me
   - icon: brands/github
     url: https://github.com/ayan84956-source
+  - icon: brands/whatsapp
+    url: https://wa.me/919106393929
+    label: WhatsApp
+  - icon: brands/instagram
+    url: https://www.instagram.com/ayan__5945/
+    label: Instagram
 education:
   - degree: B.Tech, Information Technology
     institution: RAI University, Saroda, Ahmedabad, Gujarat
