@@ -202,6 +202,7 @@ sections:
     content:
       title: Contact
       email: ayan84956@gmail.com
+      phone: "+919106393929"
       autolink: true
     design:
       columns: '1'
