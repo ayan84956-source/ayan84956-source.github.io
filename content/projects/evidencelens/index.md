@@ -13,7 +13,7 @@ tech_stack:
 links:
   - type: github
     url: https://github.com/ayan84956-source/EvidenceLens
-    label: View on GitHub
+    label: EvidenceLens
 featured: true
 ---
 
