@@ -7,9 +7,10 @@ tags:
   - YOLO
   - Python
 links:
-  - type: code
+  - type: github
     url: https://github.com/ayan84956-source/Traffic-Counter
-    label: Vehicle-Counter
+    label: View on GitHub
+featured: true
 ---
 
 A computer vision app built with YOLO11, OpenCV and Streamlit.
