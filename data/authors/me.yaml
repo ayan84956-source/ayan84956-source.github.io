@@ -20,6 +20,10 @@ links:
     label: E-mail Me
   - icon: brands/github
     url: https://github.com/ayan84956-source
+   - icon: cv
+    icon_pack: ai
+    name: Download Resume
+    url: uploads/resume.pdf
   - icon: brands/whatsapp
     url: https://wa.me/919106393929
     label: WhatsApp
