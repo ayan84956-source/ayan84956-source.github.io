@@ -20,7 +20,7 @@ links:
     label: E-mail Me
   - icon: brands/github
     url: https://github.com/ayan84956-source
-   - icon: cv
+  - icon: cv
     icon_pack: ai
     name: Download Resume
     url: uploads/resume.pdf
