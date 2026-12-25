@@ -4,8 +4,11 @@ date: 2026-12-17
 summary: Detects, tracks and counts vehicles in traffic videos by type and direction.
 tags:
   - Computer Vision
-  - YOLO
+tech_stack:
   - Python
+  - YOLO11
+  - OpenCV
+  - Streamlit
 links:
   - type: github
     url: https://github.com/ayan84956-source/Traffic-Counter
