@@ -60,6 +60,8 @@ sections:
           tag: RAG
         - name: Assistant
           tag: Assistant
+        - name: Computer Vision
+          tag: Computer Vision
       default_button_index: 0
     design:
       columns: 3
@@ -130,6 +132,9 @@ sections:
             - name: Pillow
             - name: pypdf
             - name: Docling
+            - name: OpenCV
+              icon: devicon/opencv
+            - name: Ultralytics YOLO
     design:
       style: grid
       show_levels: false
@@ -178,7 +183,6 @@ sections:
     content:
       title: Contact
       email: ayan84956@gmail.com
-      phone: "+919106393929"
       autolink: true
     design:
       columns: '1'
